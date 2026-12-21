@@ -1,0 +1,39 @@
+CRÉDITOS — Rayos X
+
+IMÁGENES
+- Retrato de Wilhelm Conrad Röntgen (entre 1888 y 1900)
+    Autor: Erwin Hanfstaengl (estudio fotográfico)
+    Licencia: Dominio público (autor fallecido en 1905; vida + 100 años o menos) — según la página de Commons (https://commons.wikimedia.org/wiki/File:Wilhelm_Conrad_R%C3%B6ntgen_(1888-1900),_88374_p.jpg#Licensing)
+    Origen: https://upload.wikimedia.org/wikipedia/commons/e/ec/Wilhelm_Conrad_R%C3%B6ntgen_%281888-1900%29%2C_88374_p.jpg
+    Página: https://commons.wikimedia.org/wiki/File:Wilhelm_Conrad_R%C3%B6ntgen_(1888-1900),_88374_p.jpg
+    Nota: descargada de Wikimedia Commons (miniatura de 1280 px del original de 4222×5435); fuente indicada en Commons: museum-digital
+- «Hand mit Ringen»: primera radiografía médica, mano de Anna Bertha Ludwig (22/12/1895)
+    Autor: Wilhelm Röntgen
+    Licencia: Dominio público (Creative Commons Public Domain Mark 1.0; publicada antes de 1931) — según la página de Commons (https://creativecommons.org/publicdomain/mark/1.0/)
+    Origen: https://upload.wikimedia.org/wikipedia/commons/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg
+    Página: https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg
+    Nota: descargada de Wikimedia Commons (miniatura de 1280 px del original de 3391×4876); copia en papel presentada al Prof. Zehnder, 1/1/1896
+- Manos sosteniendo una radiografía de columna (imagen ilustrativa moderna)
+    Autor: Ivan S (Pexels)
+    Licencia: Pexels License (uso libre, sin atribución obligatoria) (https://www.pexels.com/license/)
+    Origen: https://www.pexels.com/photo/4989192/
+    Nota: aportada por el usuario; ID deducido del nombre de archivo, URL no verificada en línea
+- Médico sosteniendo una radiografía de tórax (imagen ilustrativa moderna)
+    Autor: SHVETS production (Pexels)
+    Licencia: Pexels License (uso libre, sin atribución obligatoria) (https://www.pexels.com/license/)
+    Origen: https://www.pexels.com/photo/4225882/
+    Nota: aportada por el usuario; ID deducido del nombre de archivo, URL no verificada en línea
+- Radiografía panorámica dental (imagen ilustrativa moderna)
+    Autor: cottonbro studio (Pexels)
+    Licencia: Pexels License (uso libre, sin atribución obligatoria) (https://www.pexels.com/license/)
+    Origen: https://www.pexels.com/photo/6529219/
+    Nota: aportada por el usuario; ID deducido del nombre de archivo, URL no verificada en línea
+
+MÚSICA Y EFECTOS
+- Música y efectos de sonido sintetizados por código para este proyecto (sin muestras de terceros): sin derechos de terceros.
+
+TIPOGRAFÍAS
+- Bebas Neue, Anton, Inter, Oswald, Courier Prime — SIL Open Font License 1.1 (paquetes @fontsource, copias de licencia en .claude/skills/visual-consistency/assets/fonts/licenses/).
+
+NOTA
+- Las fotografías de stock (Pexels) son ilustrativas y modernas; no son material de época.

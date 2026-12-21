@@ -60,7 +60,7 @@
 
     // --- bucle: el último fotograma enlaza con el primero con el mismo destello cian
     if (meta.loop) {
-      S.flash(0, { peak: 1, attack: 0, hold: 0.06, decay: 0.45 });
+      S.flash(-0.5, { peak: 1, attack: 0, hold: 0.56, decay: 0.45 }); // arranca a tope ANTES de t=0 para que el motion blur del 1.er fotograma también vea el destello completo (empalme perfecto con el último)
       S.flash(S.duration - 0.3, { peak: 1, attack: 0.16, hold: 5, decay: 0.2 });
       S.cue('zap', 0, { gain: -8 });
       S.cue('riser', S.duration - 1.4, { gain: -14, dur: 1.4 });

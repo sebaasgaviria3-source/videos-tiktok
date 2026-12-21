@@ -1,0 +1,90 @@
+{
+  "video": "studio/productions/rayos-x/entregables/rayos_x.mp4",
+  "results": [
+    {
+      "check": "códec de vídeo",
+      "status": "PASS",
+      "detail": "h264 High nivel 42"
+    },
+    {
+      "check": "formato de píxel",
+      "status": "PASS",
+      "detail": "yuv420p"
+    },
+    {
+      "check": "resolución",
+      "status": "PASS",
+      "detail": "1080x1920 (esperado 1080x1920)"
+    },
+    {
+      "check": "fps",
+      "status": "PASS",
+      "detail": "30"
+    },
+    {
+      "check": "duración",
+      "status": "PASS",
+      "detail": "48.000s (esperado 48.0s ±0.1)"
+    },
+    {
+      "check": "espacio de color",
+      "status": "PASS",
+      "detail": "bt709/bt709/bt709, rango tv"
+    },
+    {
+      "check": "bitrate total",
+      "status": "PASS",
+      "detail": "9469 kb/s, 56.8 MB"
+    },
+    {
+      "check": "audio",
+      "status": "PASS",
+      "detail": "aac 2ch 44100Hz"
+    },
+    {
+      "check": "sincronía A/V",
+      "status": "PASS",
+      "detail": "audio 48.000s · vídeo 48.000s"
+    },
+    {
+      "check": "+faststart",
+      "status": "PASS",
+      "detail": "moov antes de mdat"
+    },
+    {
+      "check": "sonoridad integrada",
+      "status": "PASS",
+      "detail": "-16.2 LUFS (objetivo -16.0 ±1.5); LRA 6.4 LU"
+    },
+    {
+      "check": "pico real",
+      "status": "PASS",
+      "detail": "-1.5 dBTP (límite -1.0)"
+    },
+    {
+      "check": "silencios (>0,5 s a −50 dB)",
+      "status": "PASS",
+      "detail": "ninguno"
+    },
+    {
+      "check": "fotogramas negros",
+      "status": "PASS",
+      "detail": "ninguno"
+    },
+    {
+      "check": "imagen congelada (≥0,7 s)",
+      "status": "PASS",
+      "detail": "ninguna"
+    },
+    {
+      "check": "costura del bucle",
+      "status": "PASS",
+      "detail": "diferencia último↔primer fotograma 0.005 (entre fotogramas contiguos ≈ 0.010)"
+    },
+    {
+      "check": "fotogramas de revisión",
+      "status": "PASS",
+      "detail": "8 extraídos en studio/productions/rayos-x/entregables/qc (contact_sheet.jpg)"
+    }
+  ]
+}

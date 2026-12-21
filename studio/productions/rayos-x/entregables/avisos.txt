@@ -1,0 +1,1 @@
+La suma de escenas (48s) no coincide con la duración pedida (46s). Se respeta la suma de escenas.
