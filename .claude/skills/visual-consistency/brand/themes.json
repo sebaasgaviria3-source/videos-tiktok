@@ -1,0 +1,62 @@
+{
+  "_doc": "Fuente única de verdad de identidad visual. Cada vídeo declara meta.theme en su scenes.json. Cambiar un valor aquí lo cambia en todo el vídeo (colores, fuentes, zona segura, ritmo). brand-lint.cjs valida contra este archivo.",
+  "fontFaces": [
+    { "family": "Bebas Neue", "file": "bebas-neue-latin-400-normal.woff2", "weight": "400" },
+    { "family": "Anton", "file": "anton-latin-400-normal.woff2", "weight": "400" },
+    { "family": "Inter", "file": "inter-latin-wght-normal.woff2", "weight": "100 900" },
+    { "family": "Oswald", "file": "oswald-latin-wght-normal.woff2", "weight": "200 700" },
+    { "family": "Courier Prime", "file": "courier-prime-latin-400-normal.woff2", "weight": "400" },
+    { "family": "Courier Prime", "file": "courier-prime-latin-700-normal.woff2", "weight": "700" }
+  ],
+  "fontsBase": "/.claude/skills/visual-consistency/assets/fonts/",
+  "default": "documentary-red",
+  "themes": {
+    "xray": {
+      "label": "Rayos X · pantalla fluorescente (serie «inventos nacidos de un error»)",
+      "palette": {
+        "bg": "#0A0F1A",
+        "bg2": "#0F1830",
+        "bg3": "#16203A",
+        "accent": "#00E5FF",
+        "accentGlow": "rgba(0,229,255,0.45)",
+        "flashCore": "#E6FDFF",
+        "text": "#FFFFFF",
+        "textDim": "rgba(255,255,255,0.72)",
+        "line": "rgba(0,229,255,0.28)",
+        "shadow": "rgba(0,0,0,0.55)"
+      },
+      "fonts": { "display": "Bebas Neue", "impact": "Anton", "body": "Inter", "mono": "Inter" },
+      "safe": { "x0": 60, "x1": 900, "y0": 200, "y1": 1500 },
+      "type": { "headlineMax": 190, "headlineMin": 84, "bodyMin": 44, "markSize": 30, "lineHeight": 0.98, "tracking": "0.012em" },
+      "motion": { "fps": 30, "transition": { "type": "scan", "dur": 0.2 }, "wordStagger": 0.15, "wordDur": 0.2, "zoomPerScene": 0.1 },
+      "texture": { "scanlines": 0.07, "grain": 0.05, "vignette": 0.55, "glow": 0.18 },
+      "allowedExtra": ["#000000", "#FFFFFF"]
+    },
+    "documentary-red": {
+      "label": "Documental rojo (referencia: rojo intenso, negro y blanco, tipografía condensada gruesa)",
+      "palette": {
+        "bg": "#CD0719",
+        "bg2": "#E10A1E",
+        "bg3": "#8E0011",
+        "accent": "#0A0A0A",
+        "accentGlow": "rgba(0,0,0,0.35)",
+        "flashCore": "#FFFFFF",
+        "text": "#0A0A0A",
+        "textDim": "rgba(10,10,10,0.78)",
+        "line": "rgba(255,255,255,0.7)",
+        "shadow": "rgba(0,0,0,0.38)",
+        "paper": "#E8E8E8",
+        "white": "#F2F2F2",
+        "black": "#0A0A0A",
+        "redDeep": "#8E0011",
+        "redHi": "#E10A1E"
+      },
+      "fonts": { "display": "Oswald", "impact": "Oswald", "body": "Oswald", "mono": "Courier Prime" },
+      "safe": { "x0": 60, "x1": 940, "y0": 200, "y1": 1440 },
+      "type": { "headlineMax": 230, "headlineMin": 96, "bodyMin": 44, "markSize": 30, "lineHeight": 0.98, "tracking": "0.005em", "weight": 700 },
+      "motion": { "fps": 30, "transition": { "type": "slice", "dur": 0.35 }, "wordStagger": 0.12, "wordDur": 0.22, "zoomPerScene": 0.06 },
+      "texture": { "scanlines": 0, "grain": 0.06, "vignette": 0.35, "glow": 0 },
+      "allowedExtra": ["#000000", "#FFFFFF"]
+    }
+  }
+}
