@@ -29,6 +29,10 @@ IMÁGENES
     Origen: https://www.pexels.com/photo/6529219/
     Nota: aportada por el usuario; ID deducido del nombre de archivo, URL no verificada en línea
 
+LOCUCIÓN
+- Locución generada con IA (ElevenLabs, voz «Mario – Evocative, Deep and Warm»), aportada por el autor del vídeo.
+    Nota: la licencia y los derechos de uso de la voz dependen de las condiciones del servicio que la generó; el autor debe confirmarlos.
+
 MÚSICA Y EFECTOS
 - Música y efectos de sonido sintetizados por código para este proyecto (sin muestras de terceros): sin derechos de terceros.
 

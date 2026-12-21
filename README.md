@@ -33,6 +33,6 @@ Para un estilo distinto crea un tema en `themes.json` y plantillas en `motion-gr
 ## Estado y límites (leer)
 - ✔ Tema `xray` completo y probado con el vídeo «Rayos X». ✔ Texto, cámara, transiciones, audio sintetizado, QC y lint probados con render real.
 - ✘ Tema `documentary-red` (referencia): **solo paleta/tipografía**; faltan sus plantillas (tarjeta de foto, silueta, sello, mapa animado, ficha de dato).
-- ✘ No hay voz en off (no hay TTS instalado ni acceso a servicios de voz). ✘ El audio solo se **mide**, no se escucha: revisa el sonido a oído antes de publicar.
+- ✔ Locución: se aporta una grabación de IA y `voiceover.py` + `mix.py --voice` la ajustan al vídeo (`studio/productions/rayos-x/voz.json`); no hay TTS instalado aquí. ✘ El audio solo se **mide**, no se escucha: revisa el sonido a oído antes de publicar.
 - Las fotos de Pexels son **ilustrativas modernas**, no de época. Las imágenes históricas deben traer autor/licencia/URL (ver `credits.txt`).
 - Esto corre en un contenedor en la nube, no en tu ordenador; el render es CPU (≈ 4 fps).

@@ -1,5 +1,5 @@
 {
-  "video": "studio/productions/rayos-x/entregables/rayos_x.mp4",
+  "video": "/home/user/videos-tiktok/studio/productions/rayos-x/entregables/rayos_x.mp4",
   "results": [
     {
       "check": "códec de vídeo",
@@ -54,12 +54,12 @@
     {
       "check": "sonoridad integrada",
       "status": "PASS",
-      "detail": "-16.2 LUFS (objetivo -16.0 ±1.5); LRA 6.4 LU"
+      "detail": "-16.0 LUFS (objetivo -16.0 ±1.5); LRA 4.9 LU"
     },
     {
       "check": "pico real",
       "status": "PASS",
-      "detail": "-1.5 dBTP (límite -1.0)"
+      "detail": "-1.8 dBTP (límite -1.0)"
     },
     {
       "check": "silencios (>0,5 s a −50 dB)",
@@ -84,7 +84,7 @@
     {
       "check": "fotogramas de revisión",
       "status": "PASS",
-      "detail": "8 extraídos en studio/productions/rayos-x/entregables/qc (contact_sheet.jpg)"
+      "detail": "8 extraídos en /home/user/videos-tiktok/studio/productions/rayos-x/entregables/qc (contact_sheet.jpg)"
     }
   ]
 }

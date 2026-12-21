@@ -33,6 +33,7 @@ const spec = JSON.parse(fs.readFileSync(abs, 'utf8')), meta = spec.meta || {};
 const SK = path.join(ROOT, '.claude/skills');
 const RENDER = path.join(SK, 'professional-video-editing/scripts/render.cjs');
 const MIX = path.join(SK, 'cinematic-sound-design/scripts/mix.py');
+const VOICE = path.join(SK, 'cinematic-sound-design/scripts/voiceover.py');
 const QC = path.join(SK, 'social-media-video/scripts/qc.py');
 const outName = meta.output || (meta.title || 'video').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '');
 const outDir = path.resolve(opt('out-dir', path.join(prodDir, 'entregables')));
@@ -90,9 +91,16 @@ if (!flag('skip-render')) {
 /* ---------------------------------------------------------------- 4 audio + 5 mux */
 const final = path.join(outDir, outName + '.mp4');
 if (!flag('no-audio')) {
-  step(4, 'Mezcla de audio (efectos sincronizados + música original + loudnorm)');
-  const a = spec.audio || {}, args = [MIX, '--cues', cues, '--out', path.join(workDir, 'audio.m4a'), '--report', path.join(workDir, 'audio_report.json'), '--lufs', String(a.targetLUFS || -16), '--music-gain', String((a.music && a.music.gain !== undefined) ? a.music.gain - 1 : -20), '--bpm', String((a.music && a.music.bpm) || 120)];
+  const a = spec.audio || {}, vo = a.voiceover && a.voiceover.plan ? a.voiceover : null;
+  step(4, 'Mezcla de audio (' + (vo ? 'locución + ' : '') + 'efectos sincronizados + música original + loudnorm)');
+  const args = [MIX, '--cues', cues, '--out', path.join(workDir, 'audio.m4a'), '--report', path.join(workDir, 'audio_report.json'), '--lufs', String(a.targetLUFS || -16), '--music-gain', String((a.music && a.music.gain !== undefined) ? a.music.gain - 1 : -20), '--bpm', String((a.music && a.music.bpm) || 120)];
   if (a.music === null || a.music === false) args.push('--no-music');
+  if (vo) {
+    const wav = path.join(workDir, 'voz_timeline.wav'), spans = path.join(workDir, 'voz_spans.json');
+    const v = run('python3', ['-I', VOICE, '--plan', path.resolve(prodDir, vo.plan), '--out', wav, '--duration', String(total), '--report', path.join(workDir, 'voz_report.json'), '--spans', spans]);
+    if (v.status) die('No se pudo colocar la locución.');
+    args.push('--voice', wav, '--voice-spans', spans, '--voice-gain', String(vo.gain || 0), '--duck-music', String(vo.duckMusic !== undefined ? vo.duckMusic : 9), '--duck-sfx', String(vo.duckSfx !== undefined ? vo.duckSfx : 5));
+  }
   const r = run('python3', ['-I', ...args]); if (r.status) die('La mezcla de audio falló.');
   step(5, 'Mux (vídeo H.264 sin recodificar + AAC) con +faststart');
   const m = run('ffmpeg', ['-y', '-hide_banner', '-loglevel', 'error', '-i', silent, '-i', path.join(workDir, 'audio.m4a'), '-map', '0:v:0', '-map', '1:a:0', '-c', 'copy', '-movflags', '+faststart', '-shortest', final]);
@@ -119,6 +127,8 @@ used.forEach((k) => {
   if (ok) { cr.push(`    Autor: ${d.author}`, `    Licencia: ${d.license}${d.license_url ? ' (' + d.license_url + ')' : ''}`, `    Origen: ${d.source_url}${d.page_url ? '\n    Página: ' + d.page_url : ''}`); if (d.status) cr.push(`    Nota: ${d.status}`); }
   else cr.push(`    PENDIENTE — ${d.status || 'sin fuente'}; no se inventan autor ni licencia.`);
 });
+const voc = spec.audio && spec.audio.voiceover;
+if (voc && voc.plan) cr.push('', 'LOCUCIÓN', `- ${voc.credit || 'Locución aportada por el autor del vídeo'}`, '    Nota: la licencia y los derechos de uso de la voz dependen de las condiciones del servicio que la generó; el autor debe confirmarlos.');
 cr.push('', 'MÚSICA Y EFECTOS', '- Música y efectos de sonido sintetizados por código para este proyecto (sin muestras de terceros): sin derechos de terceros.',
   '', 'TIPOGRAFÍAS', '- Bebas Neue, Anton, Inter, Oswald, Courier Prime — SIL Open Font License 1.1 (paquetes @fontsource, copias de licencia en .claude/skills/visual-consistency/assets/fonts/licenses/).', '',
   'NOTA', '- Las fotografías de stock (Pexels) son ilustrativas y modernas; no son material de época.');

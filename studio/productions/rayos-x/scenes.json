@@ -36,7 +36,7 @@
    "gain": -19
   },
   "sfx": true,
-  "voiceover": null,
+  "voiceover": { "plan": "voz.json", "gain": -5, "duckMusic": 7, "duckSfx": 4, "credit": "Locución generada con IA (ElevenLabs, voz «Mario – Evocative, Deep and Warm»), aportada por el autor del vídeo." },
   "targetLUFS": -16,
   "truePeak": -2.0
  },

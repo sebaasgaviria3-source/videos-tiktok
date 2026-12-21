@@ -1,0 +1,237 @@
+{
+ "_nota": "Locución de IA aportada por el usuario (1 toma, 44,04 s). Las frases se identificaron por la estructura de pausas (23 tramos = 23 frases del guion), no por transcripción: verificar escuchando. Cortes dentro de silencios; 'at' = segundo del vídeo; 'tempo' = velocidad (atempo, conserva el tono).",
+ "file": "assets/voz-mario.mp3",
+ "gain_db": 0,
+ "segments": [
+  {
+   "id": "gancho-1",
+   "text": "Lo descubrió sin buscarlo…",
+   "src": [
+    0.0,
+    1.62
+   ],
+   "at": 0.12,
+   "tempo": 1.0
+  },
+  {
+   "id": "gancho-2",
+   "text": "y no sabía qué era.",
+   "src": [
+    2.03,
+    3.47
+   ],
+   "at": 2.15,
+   "tempo": 1.0
+  },
+  {
+   "id": "wurzburg-1",
+   "text": "Mil ochocientos noventa y cinco,",
+   "src": [
+    4.11,
+    5.84
+   ],
+   "at": 3.85,
+   "tempo": 1.0
+  },
+  {
+   "id": "wurzburg-2",
+   "text": "Würzburg.",
+   "src": [
+    6.06,
+    6.74
+   ],
+   "at": 5.78,
+   "tempo": 1.0
+  },
+  {
+   "id": "wurzburg-3",
+   "text": "Röntgen estudia rayos en un tubo cubierto con cartón negro.",
+   "src": [
+    7.41,
+    11.04
+   ],
+   "at": 6.62,
+   "tempo": 1.05
+  },
+  {
+   "id": "pantalla-1",
+   "text": "Al otro lado de la sala,",
+   "src": [
+    11.64,
+    12.83
+   ],
+   "at": 10.28,
+   "tempo": 1.0
+  },
+  {
+   "id": "pantalla-2",
+   "text": "una pantalla brilla sola.",
+   "src": [
+    13.06,
+    14.62
+   ],
+   "at": 11.62,
+   "tempo": 1.0
+  },
+  {
+   "id": "giro-1",
+   "text": "El tubo está tapado.",
+   "src": [
+    15.22,
+    16.42
+   ],
+   "at": 16.12,
+   "tempo": 1.0
+  },
+  {
+   "id": "giro-2",
+   "text": "Algo invisible lo atraviesa.",
+   "src": [
+    16.99,
+    18.67
+   ],
+   "at": 18.15,
+   "tempo": 1.0
+  },
+  {
+   "id": "equis-1",
+   "text": "No sabe qué es.",
+   "src": [
+    19.1,
+    20.07
+   ],
+   "at": 21.35,
+   "tempo": 1.0
+  },
+  {
+   "id": "equis-2",
+   "text": "Lo llama",
+   "src": [
+    20.54,
+    21.07
+   ],
+   "at": 22.45,
+   "tempo": 1.0
+  },
+  {
+   "id": "equis-3",
+   "text": "«equis».",
+   "src": [
+    21.35,
+    21.91
+   ],
+   "at": 23.12,
+   "tempo": 1.0
+  },
+  {
+   "id": "radiografia-1",
+   "text": "Veintidós de diciembre:",
+   "src": [
+    22.6,
+    23.94
+   ],
+   "at": 26.12,
+   "tempo": 1.0
+  },
+  {
+   "id": "radiografia-2",
+   "text": "la primera radiografía.",
+   "src": [
+    24.27,
+    25.82
+   ],
+   "at": 27.62,
+   "tempo": 1.0
+  },
+  {
+   "id": "radiografia-3",
+   "text": "La mano de su mujer,",
+   "src": [
+    26.39,
+    27.46
+   ],
+   "at": 29.4,
+   "tempo": 1.0
+  },
+  {
+   "id": "radiografia-4",
+   "text": "con el anillo.",
+   "src": [
+    27.65,
+    28.35
+   ],
+   "at": 30.62,
+   "tempo": 1.0
+  },
+  {
+   "id": "muerte-1",
+   "text": "Se cuenta que ella dijo:",
+   "src": [
+    28.89,
+    30.16
+   ],
+   "at": 33.7,
+   "tempo": 1.0
+  },
+  {
+   "id": "muerte-2",
+   "text": "«He visto mi muerte».",
+   "src": [
+    30.58,
+    31.73
+   ],
+   "at": 35.2,
+   "tempo": 1.0
+  },
+  {
+   "id": "medicos-1",
+   "text": "En semanas, los médicos ya lo usaban para ver huesos rotos.",
+   "src": [
+    32.32,
+    35.84
+   ],
+   "at": 37.9,
+   "tempo": 1.05
+  },
+  {
+   "id": "cierre-1",
+   "text": "Ganó el primer Nobel de Física,",
+   "src": [
+    36.34,
+    38.22
+   ],
+   "at": 41.37,
+   "tempo": 1.08
+  },
+  {
+   "id": "cierre-2",
+   "text": "mil novecientos uno",
+   "src": [
+    38.34,
+    39.49
+   ],
+   "at": 43.23,
+   "tempo": 1.06
+  },
+  {
+   "id": "cierre-3",
+   "text": "y no patentó nada.",
+   "src": [
+    39.81,
+    41.27
+   ],
+   "at": 44.43,
+   "tempo": 1.08
+  },
+  {
+   "id": "cierre-4",
+   "text": "¿Qué otro error cambió el mundo?",
+   "src": [
+    41.9,
+    43.83
+   ],
+   "at": 45.9,
+   "tempo": 1.05
+  }
+ ]
+}
